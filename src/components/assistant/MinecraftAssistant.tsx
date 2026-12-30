@@ -43,7 +43,7 @@ export function MinecraftAssistant({ state, now }: MinecraftAssistantProps) {
         <div className="relative shrink-0 self-start md:self-center">
           <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border border-white/20 bg-zinc-950 shadow-[0_12px_32px_-12px_rgba(255,255,255,0.2)] animate-float">
             <img
-              src="/santy-avatar.jpg"
+              src={`${import.meta.env.BASE_URL}santy-avatar.jpg`}
               alt="Avatar de Minecraft asistente personal de Santy"
               className="w-full h-full object-cover"
             />

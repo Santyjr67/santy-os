@@ -42,7 +42,7 @@ export function TopBar({
       <div className="max-w-7xl mx-auto flex items-center justify-between gap-3">
         <div className="flex items-center gap-3 min-w-0">
           <div className="lg:hidden w-8 h-8 rounded-lg overflow-hidden border border-white/15 shrink-0">
-            <img src="/santy-logo.jpg" alt="SANTY OS" className="w-full h-full object-cover" />
+            <img src={`${import.meta.env.BASE_URL}santy-logo.jpg`} alt="SANTY OS" className="w-full h-full object-cover" />
           </div>
           <div className="min-w-0">
             <div className="text-sm font-semibold text-white truncate font-display tracking-tight">

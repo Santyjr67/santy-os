@@ -150,7 +150,7 @@ export function FootballView({
           <div className="flex flex-col sm:flex-row sm:items-center gap-5">
             <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border border-white/20 shrink-0">
               <img
-                src="/santy-avatar.jpg"
+                src={`${import.meta.env.BASE_URL}santy-avatar.jpg`}
                 alt={profile.name}
                 className="w-full h-full object-cover"
               />

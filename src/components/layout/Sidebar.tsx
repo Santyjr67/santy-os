@@ -50,7 +50,7 @@ export function Sidebar({
       <div className="flex items-center gap-3 px-2 mb-8">
         <div className="w-10 h-10 rounded-xl overflow-hidden border border-white/15 bg-black shrink-0 shadow-lg">
           <img
-            src="/santy-logo.jpg"
+            src={`${import.meta.env.BASE_URL}santy-logo.jpg`}
             alt="SANTY OS logo"
             className="w-full h-full object-cover"
           />
@@ -133,7 +133,7 @@ export function Sidebar({
           className="w-full panel-subtle rounded-xl p-2.5 flex items-center gap-3 hover:border-white/15 transition-colors cursor-pointer text-left"
         >
           <img
-            src="/santy-avatar.jpg"
+            src={`${import.meta.env.BASE_URL}santy-avatar.jpg`}
             alt={profileName}
             className="w-9 h-9 rounded-lg object-cover border border-white/15"
           />

@@ -85,7 +85,7 @@ export function useSantyStore() {
         lastWaterNotifyRef.current = nowMs;
         new Notification('SANTY OS · Hora de hidratarse', {
           body: `Llevas ${drank} ml de ${state.profile.dailyWaterGoalMl} ml. Toma un vaso de agua para mantener tu explosividad.`,
-          icon: '/pwa-192x192.png',
+          icon: `${import.meta.env.BASE_URL}pwa-192x192.png`,
         });
       }
     }, 60 * 1000);

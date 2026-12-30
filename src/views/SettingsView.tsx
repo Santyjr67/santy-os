@@ -83,7 +83,7 @@ export function SettingsView({
         onUpdateProfile({ browserNotifications: true });
         new Notification('SANTY OS activado', {
           body: 'Recibirás recordatorios de hidratación mientras uses el Dashboard.',
-          icon: '/pwa-192x192.png',
+          icon: `${import.meta.env.BASE_URL}pwa-192x192.png`,
         });
       } else {
         showToast('Permiso de notificaciones denegado');
